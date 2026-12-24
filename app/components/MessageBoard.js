@@ -132,6 +132,11 @@ export default function MessageBoard({ initialMessages, viewerToken }) {
         <p className="instructions">
           type & send a message for Murphy. no edits, no take-backs. don't forget your name.
         </p>
+        <p className="accountLink">
+          <a href="https://contribute.trumpaccount.com/murphyd-10c9cf07/?secret=8YaZnHrYM3NjLmGAmx6H1wr" target="_blank" rel="noopener noreferrer">
+            Contribute to Murphy's Trump Account
+          </a>
+        </p>
       </header>
 
       <main className="feed" ref={feedRef}>
